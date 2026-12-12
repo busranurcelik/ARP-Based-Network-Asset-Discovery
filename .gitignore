@@ -1,0 +1,36 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Keep generated local report variants and temporary previews out of the repo.
+docs/~$*
+docs/academic-project-report*.docx
+docs/academic-project-report*.pdf
+!docs/academic-project-report-final.docx
+!docs/academic-project-report-final.pdf
+docs/final-submission-checklist.md
+docs/report-audit.md

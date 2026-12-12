@@ -1,0 +1,5 @@
+asset_name,ip_address,mac_address,os,role,description,expected,classification
+Kali Linux,192.168.10.128,00:0C:29:34:1E:43,Kali Linux,scanner,Netdiscover taramasını yapan makine,false,EXPECTED_HOST
+Debian 13,192.168.10.129,00:0C:29:15:A7:63,Debian 13,target,Keşfedilmesi beklenen hedef makine,true,EXPECTED_HOST
+VMware VMnet1,192.168.10.1,00:50:56:C0:00:01,Windows, infrastructure,Windows VMware VMnet1 adaptörü,false,INFRASTRUCTURE
+VMware DHCP,192.168.10.254,00:50:56:FA:51:AB,VMware, infrastructure,VMware DHCP sunucusu,false,INFRASTRUCTURE

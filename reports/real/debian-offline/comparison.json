@@ -1,0 +1,47 @@
+﻿{
+  "metadata": {
+    "data_type": "REAL",
+    "experiment": "debian-offline",
+    "network": "192.168.10.0/24",
+    "interface": "eth0",
+    "source": "data\\raw\\real\\debian-offline-scan.txt",
+    "parser_warnings": "0"
+  },
+  "summary": {
+    "expected_count": 1,
+    "found_expected_count": 0,
+    "success_rate": 0.0
+  },
+  "records": [
+    {
+      "status": "MISSING",
+      "ip_address": "192.168.10.129",
+      "mac_address": "00:0c:29:15:a7:63",
+      "asset_name": "Debian 13",
+      "classification": "MISSING",
+      "description": "Keşfedilmesi beklenen hedef makine",
+      "vendor": "",
+      "details": "Beklenen cihaz keşfedilmedi"
+    },
+    {
+      "status": "FOUND",
+      "ip_address": "192.168.10.1",
+      "mac_address": "00:50:56:c0:00:01",
+      "asset_name": "VMware VMnet1",
+      "classification": "INFRASTRUCTURE",
+      "description": "Windows VMware VMnet1 adaptörü",
+      "vendor": "VMware, Inc.",
+      "details": ""
+    },
+    {
+      "status": "FOUND",
+      "ip_address": "192.168.10.254",
+      "mac_address": "00:50:56:fa:51:ab",
+      "asset_name": "VMware DHCP",
+      "classification": "INFRASTRUCTURE",
+      "description": "VMware DHCP sunucusu",
+      "vendor": "VMware, Inc.",
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿data_type,experiment,network,interface,status,ip_address,mac_address,asset_name,classification,description,vendor,details
+REAL,debian-offline,192.168.10.0/24,eth0,MISSING,192.168.10.129,00:0c:29:15:a7:63,Debian 13,MISSING,Keşfedilmesi beklenen hedef makine,,Beklenen cihaz keşfedilmedi
+REAL,debian-offline,192.168.10.0/24,eth0,FOUND,192.168.10.1,00:50:56:c0:00:01,VMware VMnet1,INFRASTRUCTURE,Windows VMware VMnet1 adaptörü,"VMware, Inc.",
+REAL,debian-offline,192.168.10.0/24,eth0,FOUND,192.168.10.254,00:50:56:fa:51:ab,VMware DHCP,INFRASTRUCTURE,VMware DHCP sunucusu,"VMware, Inc.",

@@ -1,0 +1,2 @@
+﻿data_type,experiment,network,interface,status,ip_address,mac_address,asset_name,classification,description,vendor,details
+SAMPLE,debian-missing,192.168.10.0/24,eth0,MISSING,192.168.10.129,00:0c:29:15:a7:63,Debian 13,MISSING,Örnek beklenen hedef,,Beklenen cihaz keşfedilmedi

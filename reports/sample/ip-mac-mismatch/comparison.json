@@ -1,0 +1,27 @@
+﻿{
+  "metadata": {
+    "data_type": "SAMPLE",
+    "experiment": "ip-mac-mismatch",
+    "network": "192.168.10.0/24",
+    "interface": "eth0",
+    "source": "data\\raw\\sample\\ip-mac-mismatch.txt",
+    "parser_warnings": "0"
+  },
+  "summary": {
+    "expected_count": 1,
+    "found_expected_count": 0,
+    "success_rate": 0.0
+  },
+  "records": [
+    {
+      "status": "MISMATCH",
+      "ip_address": "192.168.10.129",
+      "mac_address": "00:11:22:33:44:55",
+      "asset_name": "Debian 13",
+      "classification": "EXPECTED_HOST",
+      "description": "Örnek beklenen hedef",
+      "vendor": "Sample Device",
+      "details": "IP eşleşiyor ancak MAC farklı"
+    }
+  ]
+}

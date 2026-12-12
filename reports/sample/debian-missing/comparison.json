@@ -1,0 +1,27 @@
+﻿{
+  "metadata": {
+    "data_type": "SAMPLE",
+    "experiment": "debian-missing",
+    "network": "192.168.10.0/24",
+    "interface": "eth0",
+    "source": "data\\raw\\sample\\debian-missing.txt",
+    "parser_warnings": "0"
+  },
+  "summary": {
+    "expected_count": 1,
+    "found_expected_count": 0,
+    "success_rate": 0.0
+  },
+  "records": [
+    {
+      "status": "MISSING",
+      "ip_address": "192.168.10.129",
+      "mac_address": "00:0c:29:15:a7:63",
+      "asset_name": "Debian 13",
+      "classification": "MISSING",
+      "description": "Örnek beklenen hedef",
+      "vendor": "",
+      "details": "Beklenen cihaz keşfedilmedi"
+    }
+  ]
+}

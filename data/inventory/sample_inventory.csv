@@ -1,0 +1,2 @@
+asset_name,ip_address,mac_address,os,role,description,expected,classification
+Debian 13,192.168.10.129,00:0c:29:15:a7:63,Debian 13,target,Örnek beklenen hedef,true,EXPECTED_HOST

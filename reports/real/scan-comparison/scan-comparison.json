@@ -1,0 +1,50 @@
+﻿{
+  "metadata": {
+    "data_type": "REAL",
+    "network": "192.168.10.0/24",
+    "first_source": "data\\raw\\real\\netdiscover-first-scan.txt",
+    "second_source": "data\\raw\\real\\netdiscover-second.txt"
+  },
+  "summary": {
+    "first_scan": {
+      "name": "first-scan",
+      "device_count": 3,
+      "expected_count": 1,
+      "found_expected_count": 1,
+      "success_rate": 100.0
+    },
+    "second_scan": {
+      "name": "second-scan",
+      "device_count": 3,
+      "expected_count": 1,
+      "found_expected_count": 1,
+      "success_rate": 100.0
+    },
+    "common_device_count": 3,
+    "only_first_count": 0,
+    "only_second_count": 0,
+    "common_devices": [
+      {
+        "ip_address": "192.168.10.1",
+        "mac_address": "00:50:56:c0:00:01",
+        "vendor": "VMware, Inc."
+      },
+      {
+        "ip_address": "192.168.10.129",
+        "mac_address": "00:0c:29:15:a7:63",
+        "vendor": "VMware, Inc."
+      },
+      {
+        "ip_address": "192.168.10.254",
+        "mac_address": "00:50:56:fa:51:ab",
+        "vendor": "VMware, Inc."
+      }
+    ],
+    "ip_match_count": 3,
+    "mac_match_count": 3,
+    "exact_ip_mac_match_count": 3,
+    "device_set_consistency_rate": 100.0
+  },
+  "only_first": [],
+  "only_second": []
+}

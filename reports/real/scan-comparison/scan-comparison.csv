@@ -1,0 +1,20 @@
+﻿metric,value
+data_type,REAL
+first_scan,first-scan
+second_scan,second-scan
+first_device_count,3
+second_device_count,3
+common_device_count,3
+only_first_count,0
+only_second_count,0
+ip_match_count,3
+mac_match_count,3
+exact_ip_mac_match_count,3
+first_success_rate,100.00
+second_success_rate,100.00
+device_set_consistency_rate,100.00
+
+set,ip_address,mac_address,vendor
+COMMON,192.168.10.1,00:50:56:c0:00:01,"VMware, Inc."
+COMMON,192.168.10.129,00:0c:29:15:a7:63,"VMware, Inc."
+COMMON,192.168.10.254,00:50:56:fa:51:ab,"VMware, Inc."
